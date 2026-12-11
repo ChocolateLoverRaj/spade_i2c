@@ -1,8 +1,8 @@
 [libraries.nstd]
-commit = "9cb4bf8e9aad13f8064223b1fad9c64f4428d870"
+commit = "476278b23c1944f657d4a73db43d2befda42d3be"
 
 [libraries.ready_valid]
-commit = "ad19d23597c090cef7a96b85d61355ee027349df"
+commit = "3c3bfbcb4755d0b1a865c3ab75c17b21582b8ec8"
 
 [spade]
-commit = "c8762341bc07485d2949c9494d43dee3d31ef7d4"
+commit = "66784556912f727a7d30f737ca81abe165916a6e"
