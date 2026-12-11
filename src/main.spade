@@ -3,7 +3,6 @@ mod config;
 
 use std::conv::concat_arrays;
 use by_bit::i2c_controller_by_bit;
-use ready_valid::Rv;
 pub use config::Config;
 
 pub struct Output {
@@ -279,7 +278,7 @@ pub entity i2c_controller<#uint N>(
     req: Rv<Req>,
     config: Config<N>,
 ) -> Output {
-    let Rv { _data: req, ready } = req;
+    let Rv { _payload: req, is_ready: ready } = req;
     let (by_bit_ready, by_bit_ready_inv) = port();
     decl state;
     decl read_bit;
